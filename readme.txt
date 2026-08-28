@@ -1,5 +1,1 @@
-Hello World
-
-LOLLOLOLLOLOLOLOLOLOLOLOLOOLOLOLOLOLOLL
-
-MaBruh
+ini peruabahan pertama
